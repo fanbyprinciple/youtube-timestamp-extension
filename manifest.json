@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Timestamp Copier",
+  "version": "1.0",
+  "description": "Copies video title, author, link, and current timestamp from YouTube.",
+  "permissions": [
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/icon-original.png",
+      "48": "images/icon-original.png",
+      "128": "images/icon-original.png"
+    }
+  },
+  "icons": {
+     "16": "images/icon-original.png",
+      "48": "images/icon-original.png",
+      "128": "images/icon-original.png"
+  }
+}
